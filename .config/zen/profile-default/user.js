@@ -21,3 +21,6 @@ user_pref("browser.urlbar.trimURLs", false);
 
 // move extensions from url bar back to actual toolbar (https://github.com/zen-browser/desktop/issues/13831)
 user_pref("zen.view.overflow-webext-toolbar", false);
+
+// try to fix subpixel text rendering issues (https://github.com/zen-browser/desktop/issues/14313)
+user_pref("gfx.text.subpixel-position.force-enabled", true);
