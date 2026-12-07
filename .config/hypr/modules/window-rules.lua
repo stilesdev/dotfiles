@@ -16,6 +16,7 @@ hl.window_rule({
     float = true,
     pin = true,
     size = { 622, 652 },
+    no_screen_share = true,
 })
 
 -- Force applications to open in floating mode
