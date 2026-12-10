@@ -1,5 +1,0 @@
-*:not(code):not(pre):not(kbd):not(samp) {
-  font-kerning: normal !important;
-  font-optical-sizing: none !important;
-  text-rendering: geometricPrecision !important;
-}
