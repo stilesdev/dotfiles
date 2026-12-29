@@ -14,7 +14,7 @@ export SSH_AUTH_SOCK=/run/user/$(id -u)/gnupg/S.gpg-agent.ssh
 # check card status to make sure Yubikey is loaded
 gpg --card-status >/dev/null 2>&1
 
-eval "$(fnm env --corepack-enabled)"
+eval "$(fnm env)"
 
 # fzf catppuccin mocha color theme
 export FZF_DEFAULT_OPTS=" \
