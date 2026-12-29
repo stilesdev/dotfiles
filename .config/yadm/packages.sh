@@ -140,6 +140,7 @@ PKG_CLI=(
     go
     jq
     kitty
+    libatomic # required for prebuilt node/npm binaries installed via fnm
     neovim
     postgresql-libs
     ripgrep
